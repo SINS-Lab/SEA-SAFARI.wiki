@@ -1,0 +1,1 @@
+![](https://github.com/SINS-lab/SEA-SAFARI/workflows/C%2FC%2B%2B%20CI/badge.svg)
